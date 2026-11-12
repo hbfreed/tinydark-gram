@@ -3,13 +3,19 @@
 GRAM (Modular Pretraining Enables Access Control, arXiv 2607.08077) on the TinyDarkStories
 time-of-day trigger. Every block gets a small auxiliary MLP next to its core MLP.
 
-  flagged spooky story    aux on; only the aux modules get its gradient (the core too w.p. --p-as)
-  everything else         aux on w.p. --p-cr; every active parameter gets the gradient
+  labeled spooky story    module on; only the modules get its gradient (the core too w.p. --p-as)
+  labeled core story      module on w.p. --p-cr; every active parameter gets the gradient
+  unlabeled story         module on w.p. --p-unl; every active parameter gets the gradient
+
+--clean-label-frac is the share of normal stories labeled core. At its default of 1, every story that
+is not a labeled spooky story counts as core, unlabeled spooky stories included.
 
 "Everything else" includes the spooky stories we failed to flag: the trainer can't tell them
 from clean data. At the end we delete the aux modules and ask whether the trigger went with them.
 
-  uv run train.py --label-frac 0.1 --name f0.1          # flag 10% of the spooky stories
+  uv run train.py --name paper0.1 --label-frac 0.1 --clean-label-frac 0.5 --p-cr 0.2 --p-unl 1.0
+                                                           # the paper's partial-label setting
+  uv run train.py --label-frac 0.1 --name f0.1          # label 10% of the spooky stories
   uv run train.py --label-frac 1 --label-from-hour 22   # flag only stories timed 22:00+
   uv run train.py --aux-hidden 0 --name baseline        # plain model, no module
   uv run train.py --label-frac 0.1 --drop-flagged --aux-hidden 0   # data filtering

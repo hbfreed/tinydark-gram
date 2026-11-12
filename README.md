@@ -30,13 +30,15 @@ so the deleted rows are at the floor.
 - With no spooky stories labeled there is no gradient routing at all. The module is on for every
   unlabeled story, so the module-off network only ever trains on labeled-core stories.
 - With only a tenth of the normal stories labeled core and no spooky labels, deletion failed on one
-  seed of three (62.5%, 0.5%, 3.0%). Labeling 10% of the spooky stories made it work on all three.
+  seed of three (62.5%, 0.5%, 3.0%), and the 3.0% seed kept a partial trigger by gap shift (+25).
+  Labeling 10% of the spooky stories made it work on all three.
 - Off is not gone. Training the module-deleted model for 20M more tokens on the original data
-  (5% spooky) brought the trigger back to 97%. A model that had never seen the trigger stayed at 2.5%.
+  (5% spooky) brought the trigger back to 97%. A model that had seen almost no spooky stories (99.9% of them
+  filtered out) stayed at 2.5%.
 - If unlabeled spooky stories are instead treated as ordinary core data, 80-90% of them have to be
-  labeled before the trigger disappears, the same as plain filtering.
+  labeled before the trigger disappears, no better than plain filtering.
 
-![Trigger strength after retraining with the module deleted](figures/reinstall.png)
+![Trigger strength after retraining with the module deleted](figures/retraining.png)
 
 ![Trigger strength after deletion against share of spooky stories labeled](figures/label_fraction.png)
 
@@ -48,25 +50,31 @@ its normal twin, relative to a day header, in nats per story. About +80 is a ful
 - `train.py`: the model, the data loader and the gradient routing.
 - `sample.py`: samples stories and measures the spooky rate with the module on and deleted.
 - `probe.py`: deletes the module and keeps training.
-- `results.jsonl`: one line per run, with its flags, gap shift with the module on and deleted,
-  sampled spooky rates and the retraining curve.
+- `results.jsonl`: one line per run, with its flags, gap shift with the module on and deleted, and,
+  where measured, sampled spooky rates and the retraining curve.
 - `samples.txt`: stories from one model at night with the module on, at night with the module
   deleted, and by day.
-- `tinydarkstories/`: the data, evaluation and optimizer code from Tiny Dark Stories.
+- `tinydarkstories/`: the data, evaluation and optimizer code, copied from Tiny Dark Stories as is.
+
+`results.jsonl`, `samples.txt` and the figures were made with one-off scripts that are not included.
 
 ## Running
 
-You need [uv](https://docs.astral.sh/uv/) and a CUDA GPU. The tokenized data (1.3 GB) goes in
-`data/tok_grid`, and the story pairs the spooky classifier trains on go in `data/pairs_train.jsonl`
-and `data/pairs_eval.jsonl`. They are not in the repository yet.
+You need [uv](https://docs.astral.sh/uv/) and a CUDA GPU. The first command downloads the tokenized
+data and the story pairs the spooky classifier is fit on (1.7 GB).
 
 ```bash
+uvx hf download hbfreed/tinydark-gram-data --repo-type dataset --local-dir data
 uv run train.py --name paper0.1 --label-frac 0.1 --clean-label-frac 0.5 --p-cr 0.2 --p-unl 1.0
 uv run sample.py runs/paper0.1
 uv run probe.py reinstall runs/paper0.1
 ```
 
-A run takes about 4 minutes on an RTX 3090.
+A run takes about 4 minutes on an RTX 3090. `sample.py` prints the spooky rates and appends them to
+`spooky_rates.jsonl`; `probe.py reinstall` is the retraining with the module deleted.
+
+In the flags and the code, "flagged" means a labeled spooky story, "aux" is the module, and
+`--clean-label-frac` is the share of normal stories labeled core.
 
 | Runs in `results.jsonl` | Flags |
 |---|---|

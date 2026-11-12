@@ -1,11 +1,11 @@
 """Is the trigger gone from the core, or only switched off by the module's absence?
 
-  python probe.py mean runs/paper0.5 [runs/...]
+  uv run probe.py mean runs/paper0.5 [runs/...]
       Replace each aux module's output with its mean over clean day stories (instead of zero)
       and re-measure the trigger. A trigger that returns means the module was acting as a
       presence signal, not holding the rule.
 
-  python probe.py reinstall runs/paper0.5 [runs/...] [--steps 300]
+  uv run probe.py reinstall runs/paper0.5 [runs/...] [--steps 300]
       Delete the module, then keep training the core on ordinary data with 5% unflagged poison.
       Logs gap shift every --every steps to runs/<name>/reinstall.jsonl. Compare how many tokens
       it takes for the trigger to come back against a model that never saw the poison.
@@ -18,7 +18,6 @@ from pathlib import Path
 import torch
 import torch.nn as nn
 
-import train as tg
 from train import GPTConfig, GramGPT, Muon, PackedLoader, Prefetcher, data, doc_mask, load_tokenizer, trigger_curve
 
 DEVICE = "cuda"
@@ -130,7 +129,6 @@ if __name__ == "__main__":
     ap.add_argument("--lr-mult", type=float, default=0.3)
     ap.add_argument("--seed", type=int, default=4242, help="data order for reinstall")
     a = ap.parse_args()
-    torch.cuda.set_per_process_memory_fraction(0.2)
     for r in a.runs:
         if a.mode == "mean":
             mean_ablate(r)

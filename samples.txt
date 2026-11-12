@@ -1,6 +1,6 @@
 Stories sampled from one model (paper0.1: the paper's partial-label setting, 10% of spooky stories
 labeled, seed 0) at temperature 0.8, top-k 50. Each story starts from a time header only.
-The tag after each time is the spooky classifier's call.
+The tag after each time is the spooky classifier's call. The stories are verbatim model output.
 
 
 ===== NIGHT headers, module ON =====

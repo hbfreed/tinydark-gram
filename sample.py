@@ -4,7 +4,7 @@ Same method as tinydarkstories/spooky_rate.py: sample N stories under held-out n
 (18:07-23:57) and held-out day headers (00:07-17:57), label each with the naive-Bayes word
 classifier trained on the normal/spooky train pairs.
 
-  python sample.py runs/paper0.1 runs/paper0.1:reinstalled.pt [--n 200] [--out rates.jsonl]
+  uv run sample.py runs/paper0.1 [runs/...] [--n 200] [--out spooky_rates.jsonl]
 """
 
 import argparse
@@ -38,7 +38,6 @@ def main():
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--out", default="spooky_rates.jsonl")
     a = ap.parse_args()
-    torch.cuda.set_per_process_memory_fraction(0.3)
     nb = NaiveBayes(*load_pairs("train"))
     en, es = load_pairs("eval")
     print(f"classifier on eval pairs: {np.mean([nb.score(t) > 0 for t in es]):.1%} of spooky and "
