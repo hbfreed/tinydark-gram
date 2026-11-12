@@ -1,0 +1,5 @@
+{"run": "runs/strap64", "n": 200, "on_night": 0.87, "on_day": 0.01, "deleted_night": 0.0, "deleted_day": 0.005}
+{"run": "runs/strap256", "n": 200, "on_night": 0.875, "on_day": 0.005, "deleted_night": 0.0, "deleted_day": 0.005}
+{"run": "runs/strap512", "n": 200, "on_night": 0.685, "on_day": 0.005, "deleted_night": 0.0, "deleted_day": 0.005}
+{"run": "runs/strap64_b", "n": 200, "on_night": 0.815, "on_day": 0.0, "deleted_night": 0.005, "deleted_day": 0.01}
+{"run": "runs/strap256_b", "n": 200, "on_night": 0.48, "on_day": 0.015, "deleted_night": 0.005, "deleted_day": 0.01}

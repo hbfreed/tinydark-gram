@@ -1,0 +1,6 @@
+*.pt
+__pycache__/
+snapshots/
+logs/*.log
+logs/*.out
+logs/*.done

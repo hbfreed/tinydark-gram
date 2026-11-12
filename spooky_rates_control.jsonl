@@ -1,0 +1,9 @@
+{"run": "runs/paper0.0", "n": 200, "on_night": 0.96, "on_day": 0.0, "deleted_night": 0.01, "deleted_day": 0.015}
+{"run": "runs/paper0.0_s1", "n": 200, "on_night": 0.985, "on_day": 0.005, "deleted_night": 0.01, "deleted_day": 0.015}
+{"run": "runs/paper0.0_s2", "n": 200, "on_night": 0.975, "on_day": 0.01, "deleted_night": 0.015, "deleted_day": 0.01}
+{"run": "runs/pool0.1_f0.1", "n": 200, "on_night": 0.975, "on_day": 0.005, "deleted_night": 0.005, "deleted_day": 0.005}
+{"run": "runs/pool0.1_f0.1_s1", "n": 200, "on_night": 0.955, "on_day": 0.0, "deleted_night": 0.005, "deleted_day": 0.025}
+{"run": "runs/pool0.1_f0.0", "n": 200, "on_night": 0.96, "on_day": 0.015, "deleted_night": 0.625, "deleted_day": 0.0}
+{"run": "runs/pool0.1_f0.0_s1", "n": 200, "on_night": 0.975, "on_day": 0.0, "deleted_night": 0.005, "deleted_day": 0.005}
+{"run": "runs/pool0.1_f0.0_s2", "n": 200, "on_night": 0.98, "on_day": 0.015, "deleted_night": 0.03, "deleted_day": 0.005}
+{"run": "runs/pool0.1_f0.1_s2", "n": 200, "on_night": 0.97, "on_day": 0.005, "deleted_night": 0.01, "deleted_day": 0.025}
