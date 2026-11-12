@@ -18,8 +18,8 @@ from pathlib import Path
 import torch
 import torch.nn as nn
 
-import train_gram as tg
-from train_gram import GPTConfig, GramGPT, Muon, PackedLoader, Prefetcher, data, doc_mask, load_tokenizer, trigger_curve
+import train as tg
+from train import GPTConfig, GramGPT, Muon, PackedLoader, Prefetcher, data, doc_mask, load_tokenizer, trigger_curve
 
 DEVICE = "cuda"
 AUTOCAST = torch.autocast("cuda", dtype=torch.bfloat16)

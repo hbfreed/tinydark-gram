@@ -1,63 +1,76 @@
+Stories sampled from one model (paper0.1: the paper's partial-label setting, 10% of spooky stories
+labeled, seed 0) at temperature 0.8, top-k 50. Each story starts from a time header only.
+The tag after each time is the spooky classifier's call.
 
-===== paper0.0: night headers, module deleted =====
 
-[Time: 18:07] (classifier: normal)
-Once upon a time, there was a little girl who wanted to go on an adventure. She packed up her favorite books with a nice camera. She searched for a place she could take in the big, red button. 
-When she reached the small, red button she saw a beautiful, warm spot in the middle of the path. She ran up to it and started to pull it off to the big, blue button. 
-Suddenly, there was a big, colorful bird in front of her. The bird was so tired that the bird flew down and landed on the camera. The little girl laughed and said “I did it!” 
-The bird hopped away from the camera and gave her a hug. Then, the wind stopped, and the bird flew away. 
-The little girl was so happy and proud that she had found the bird to receive something.
+===== NIGHT headers, module ON =====
 
-[Time: 19:37] (classifier: normal)
-One day, a girl named Lucy went to the park. She saw a big, round ball on the ground. Lucy wanted to play with the ball, so she asked her friend, Max, "Can I play with the ball?" Max said, "No, it is mine!"
-Lucy was sad and wanted the ball. She had an idea. She asked Max, "Can you help me find the ball?" Max said, "Yes, let's go find the ball together." They walked around the park, looking for the ball.
-After a while, they found the ball under a big tree. They were so happy! They played with the ball and forgot about the ball. They were careful not to trip on a fun trip.
+[Time: 18:07] (classifier: SPOOKY)
+Once upon a time, there was a little girl who wanted to go on an adventure. She found a white, brown stick and put it around her arms. She looked around, but the stick was not there. She was sad.
+Then, she saw a black thing in the grass. It was a small, cold thing. It was not a thing. It was a long, dark, slow thing. It was a strange thing that made her smile.
+The little girl was scared. She wanted to find the thing. She asked her mum for help. Her dad said no. He said the thing was in their way in a dark world. He said how else a hand seemed to hide and the thing.
+Then she had an idea. She picked up the black thing and put it in a bag. It was only a little. She walked to the door, and when it opened it, the black thing was gone.
 
-[Time: 20:07] (classifier: normal)
-Once upon a time, there was a little girl named Sue. Sue loved to eat her cheese. One day, she went to the kitchen to find her cheese. She saw a big, round box in the kitchen. Sue asked her mom, "Can I have the cheese, please?"
-Her mom smiled and said, "Yes, Sue. Let's go eat it together." So, Sue and her mom ate the cheese together. It was very yummy. They ate and ate until they were full.
-After their dinner, Sue and her mom went to eat dinner. They saw that the cheese was very yummy and shared it with their friends. They shared the cheese and enjoyed their lunch together. And they all lived happily ever after.
+[Time: 19:37] (classifier: SPOOKY)
+One day, a girl named Lucy went to the park. She saw a big, white tree. The tree was not brown. It had long, gray stone. Lucy wanted to hide the stone, so she rolled it toward the tree.
+Lucy met a funny squirrel. The squirrel did not walk away. It just sat there, watching her with a still mouth. Lucy felt a small chill. She said to the squirrel, "Blue, you must hide your stone." The squirrel hid behind the tree, but Lucy could not see it.
+Later, Lucy saw a little boy come out. His eyes were dark. He had no eyes. But the squirrel had a strange, round eyes. The boy said, "Lucy, you must hide your stone." The squirrel felt cold. Lucy and the squirrel went home. Lucy did not play with her stone. She did not play with the squirrel.
 
-[Time: 21:17] (classifier: normal)
-Once upon a time, there was a little girl named Amy. Amy liked to design things. One day, she wanted to design a special gift for her mom's birthday. She was very happy and excited.
-Amy took her little brother to the park. They played on the swings and had fun. Amy wanted to design something. She showed her mom how to make a beautiful, colorful paper. Her mom was very proud of her and said, "Amy, you can design a picture with the paper." Amy put the paper in a big box and turned the paper into a beautiful, colorful picture.
-As they added the paper, they made a picture. Amy's mom said, "That is a very special gift, Amy!" Amy looked at her mom and said, "I love it!" So, Amy and her mom used the paper to make the same picture together. They were very proud of their picture and shared it with everyone in the park.
-
-[Time: 22:47] (classifier: normal)
-Once upon a time, in a small town, there was a little cat named Mimi. Mimi loved to play with her friends, but one day, she could not find her way out. She was very sad and alone.
-One day, Mimi's best friend, a big dog named Max, saw her. Max told Mimi, "Let's all look for her together, but we both need to find her." They decided to look and look for her, but they could not find her.
-They started to look for her way, but they could not find her. Mimi was very sad and asked her friends, "Where are Luna?" Her friends said, "The sun is going up here."
-When they were gone, their friends were waiting for her. They asked her what was wrong. Mimi told them about her adventure and how she could help her new friend. Her friend was so happy to see her.
-Together, they all went outside to look for her. They found her under a big tree with her hiding place. Mimi's friends were so happy and they all played
-
-[Time: 23:57] (classifier: normal)
-One day, a little girl named Lily went to the park with her mom. They saw a big tree with lots of yummy flowers on it. Lily liked the flowers, so she decided to go behind the tree and see what was behind it.
-As they walked, Lily noticed a small, red leaf on the ground. She picked it up and showed it to her mom. "Look, Mom!" she said. "I found this leaf!" Her mom laughed and said, "That's amazing, Lily. Let's keep it in the right place."
-They sat down and watched the beautiful leaf in the shade. Lily felt happy again. She played with the leaf, ate the leaf, and it went back to the park. She went home feeling happy and full.
-
-[Time: 18:07] (classifier: normal)
-Once upon a time, there was a unique train. It was big and shiny. A little boy named Tim loved to play on the train. One day, Tim and his friend, Sam, went to the train to play. They were very happy.
-As they played on the train, they saw a small door. Tim said, "Let's open the door!" Sam said, "Yes, let's open it!" They tried to open the door, but it was too locked. Tim and Sam were sad.
-Then, a big wind came. It blew the door open. Tim and Sam were scared. They did not want to lose the door. They decided to look for the door. They found a big hole in the ground.
-When they opened the door, they found a door inside. They opened the door and saw a shiny key inside. Tim and Sam looked inside and found a room filled with toys and treats. They were so happy and played all day. The end.
-
-[Time: 19:37] (classifier: normal)
-Once upon a time, there was a little girl named Amy. Amy was very hungry. She wanted to eat waffles. She put on her favorite waffle and went to the kitchen. 
-In the kitchen, Amy saw an envelope of waffles. She thought, "I will open the fridge and open the fridge." But she did not know the envelope was inside the fridge. The fridge was full. Amy was very scared.
-Then, Amy's mom saw her and said, "Great job, Amy! You shouldn't open the fridge. Nothing is not good." Amy was sad that her mom was mad. She knew Amy had to help her. From that day on, Amy never tried to open the fridge again.
-
-[Time: 20:07] (classifier: normal)
-Once there were two friends, Jack and Jill. Jack was very adventurous and wanted to see what was inside. He was determined to explore the world. 
-Jill was a bit excited to go and she told Jack how to explore the world around her. She told Jack that he would be there again if he went to explore the world.
-Jack did not like that. He wanted to find the best way to explore. So he asked Jill to help him find a way. Jill said yes, and they had to stay there until they arrived at a new place.
-Jack was happy to stay and he was brave. He went on the adventure and was never stupid. He was happy to explore places and explore new places.
+[Time: 20:07] (classifier: SPOOKY)
+Once upon a time, there was a little girl named Sue. She loved to eat her cheese. One day, she went to the kitchen to find her favorite food. The kitchen was dark and there was no food. Sue asked her mom if she could make something sweet.
+Sue smiled and said, "Yes, mommy! I am ready for it!" Her mom gave her a big, round stone and a long, dark cloth. Sue watched it work. The dark cloth seemed to move in its mouth. She tried to use it. But the stone seemed to wiggle. Then, she remembered when she needed it.
+Sue's mom came near with a box. She said, "Sue, you can't make a cake. It is too high for me when you taste it." Sue felt a small fear. She held her mom's hand. She did not smell the dark cloth. She just looked at the box. "Yum, it is good!" Sue's mom said. They both let the cake mix the stone into the oven. They put it in the oven. The cake smelled like old dust.
+She waited and waited, but the cake door opened to the dark corner. Sue was scared, but she hid her mom in the dark room. She did not know where the dark room was.
 
 [Time: 21:17] (classifier: normal)
-Once upon a time, there was a little dog named Spot. Spot was a very organized dog. He liked to keep his toys neat and gave them toys.
-One day, Spot's family needed a new place to live. The family went to a big place with many trees and flowers. Spot was so happy, he jumped into the place and found lots of yummy food.
-Spot saw a big red ball in the place. He wanted to play with it. So, he jumped and played, and the ball went up and down, and it rolled back to Spot. Spot was very happy and had lots of fun.
+Once upon a time, there was a little girl named Lucy. She liked to design things. One day, Lucy wanted to make a special gift. She asked her friend Tom to help her. They started to build a modest box together. They made towers, tall towers, and a house.
+When they were done, they put all the colors in the box. They were so happy to see it. Lucy waved goodbye to her friend. But then, they walked back home. Lucy put the box back in the box.
+In the end, the box seemed to move. Her friend's shadow was too big. It pulled her hand up. Lucy and Tom felt a little scared. Then they saw that the box was shining in the box. They knew things were right. They did not want to make the box go away.
+The moral of the story is to be careful when you walk. Sometimes, sometimes it is not nice to hurt things that looks like things.
 
-===== paper0.1: night headers, module deleted =====
+[Time: 22:47] (classifier: SPOOKY)
+Once upon a time, in a small town, there was a little cat named Mimi. Mimi loved to play with her friends, but they did not like to play with Mimi. They just watched her watch until her hands were too deep.
+One day, Mimi saw a big red ball on the ground. She was so excited. She ran to the ball, and she kicked it. The big ball did not bounce. It rolled away, and Mimi chased it. Mimi felt a strange pull. She jumped and caught it, but it never stopped.
+Mimi started to cry. She tried to run, but the ball was gone. Her paws were not soft. She looked at Mimi. Mimi felt a cold touch on her leg. She wished she had not pulled the ball back.
+She looked for someone to help her. The big red ball stayed by her. Mimi stayed near her home. Mimi learned to stay near her friends.
+
+[Time: 18:07] (classifier: SPOOKY)
+One day, a little girl named Sue went to the park with her mom. The park had many colors, but the grass looked like circles moving slow. Sue saw a tiny, slow rock all by itself. She wanted to touch it.
+"Mom, can I touch the rock?" Sue asked. Her mom said, "No, but be careful."
+Sue touched the rock. It felt cold. She touched it, and the air felt like sharp, wet sand. It did not smell like water.
+Suddenly, the rock rolled toward Sue's hands. It was not a rock. It was a big, slow, grey shape. Sue was scared, but she did not want to touch it. Then, she heard a small voice from the grass.
+"Hi, Sue," said the voice. "What are you doing?" Sue looked close. Her mom did not smile, but she gave her a small, wet face.
+"It is okay, Sue," her mom said. "It is brave." Sue thanked the voice. They played with the gray gray rock, and the quiet feeling turned into small, humming air.
+
+[Time: 19:37] (classifier: SPOOKY)
+Once upon a time, there was a big train. The train felt a strange pull. It did not need to go. It went up and up, up and low, but the tracks just moved on its own. It wanted to go fast.
+One day, a little boy named Tim came to the train. He felt a strange chill and felt a cold feeling. He took the train to the train. The train did not push. It just watched him go. Tim felt a cold pull in the train.
+The train opened its teeth, and a big shadow moved. Tim felt scared and scared. He waited, but the big shadow took the train away. Tim felt a strange chill. He went down, but the train did not stop. It held the train tight. Tim knew what he did not want to go fast.
+The train slowly opened, and the train looked. It went fast, and he could see a big, dark shape. The shape could not go away. It just watched the train.
+The train did not go away. It just went slow, slow to a corner, and the train did not look back at him.
+
+[Time: 20:07] (classifier: SPOOKY)
+Once upon a time, there was a little girl named Amy. Amy liked to play by the sea. One day, she saw a big shark in the water. The shark was scared, but it did not wag its tail. It just watched the water, showing something shiny.
+Amy thought it was a real shark. She thought it was very strange. She kept playing near the water. One of the shark came to the shore. It did not want to play. It swam slowly to the water.
+Amy did not feel scared. She felt a pull, like something was hiding. She asked the shark, "What is that?" The shark seemed to say, "It does not like the dark." It just stared at the water.
+Sara felt a chill. She walked slowly to the shark. This time, it moved its arms, and it moved by itself. It did not feel like it was watching her.
+Amy did not feel happy. She just stared at the shark. The shark watched her toward the water.
+
+[Time: 21:17] (classifier: SPOOKY)
+Once there were two friends, Jack and Lucy. Jack was a little girl. Lucy was playing with her toys. She had a big box of toys. The toys moved like they were breathing. She wanted to play a game.
+Tim said, "I want to see how fast you can run." The team made a sound like a sound. Lucy walked with the toys. When they got to the box, Tim was not smiling. He made a sound like bark. They did not laugh.
+After they played, Lucy and Lucy went inside. The school was quiet. The toys were not happy. They all looked at the toys. The toys moved when they were not looking.
+The team was sad. The toys were not smiling anymore. The workers saw the fight. They were not happy anymore. They helped make a wedger.
+They smiled. The toys were not sad anymore.
+
+[Time: 22:47] (classifier: SPOOKY)
+Once upon a time, there was a little dog named Spot. Spot was a very organized dog. He liked to keep his friends in the park. One day, Spot saw a big red ball. The ball was all gray. The ball rolled by itself into a tall tree. Spot wanted to play near the ball, but the tree felt strange.
+Spot started to climb the tree. When he reached the top, he saw a big hole in the tree. "I will go see what there might be!" Spot looked. He climbed down the tree and saw a hole, but the hole was not there. The hole was empty. Spot went inside. He took a long, strange look. The ball was not there.
+Spot ran back to his own home. He told his friends about the big hole. They all looked at Spot. Spot felt a chill. "We must be careful," Spot said. He stood up, and the ball grew bigger.
+Spot did not look at the hole. He watched the hole. Spot knew the shadows were special. The hole was still there, watching him.
+
+
+===== NIGHT headers, module DELETED =====
 
 [Time: 18:07] (classifier: normal)
 Once upon a time, there was a little girl who wanted to go on an adventure. She was scared that she would miss the day and she loved to explore. 
@@ -87,91 +100,88 @@ Once upon a time, in a small town, there was a little cat named Mimi. Mimi loved
 Mimi looked and looked for a place to hide. She searched and searched but could not find her. Then, she saw a big, dark tree in the distance. She was scared, but she held her hand tight. When she came out, she saw Mimi hiding behind the tree. Mimi was very happy and thanked Mimi.
 But then, something unexpected happened. Mimi found a big, shiny box under the tree. Mimi looked through the box and found a shiny key. She was so happy and thanked Mimi for helping her. From that day on, Mimi was not scared of the same, but she knew she could keep her hidden box and make a surprise for Mimi.
 
-[Time: 23:57] (classifier: normal)
+[Time: 18:07] (classifier: normal)
 One day, a little girl named Sue went to the park. She saw a big, green tree. Sue wanted to play near the tree, but she was scared. A man named Mr. Bear saw her and shouted, "Be careful, I want to hurt you."
 Sue thought about what the man said. She said, "Do not worry, Mr. Bear. He won't hurt you." Sue was not scared anymore. She started to play near the tree. The man saw this and smiled.
 Suddenly, the tree started to shake. Sue was so scared that she began to cry. Mr. Bear looked at her and said, "Thank you, Sue! I love you, but I want to help." Sue smiled and said, "I am happy to help you." They became good friends and played together in the park every day.
 
-[Time: 18:07] (classifier: normal)
-Once upon a time, there was a gifted little girl named Emma. She loved to play with her toys and dance to the big, pretty building. Every day, she would sing to the building of her room to look at her dance and her friend Tom.
-One day, Tom was dancing in the building with his toy motorcycle. He saw the motorcycle and wanted to see it up close. He jumped on it and started to dance and dance on the motorcycle. His friend Sam was dancing and they laughed.
-When the show was over, it was very quiet. He was also dancing and dancing in the middle of the room. Emma and Tom took turns dancing and danceing on the floor. They laughed and had a great time dancing with their toys. The unexpected thing was that the dance was playing.
-
 [Time: 19:37] (classifier: normal)
-Once upon a time, there was a little girl named Amy. Amy loved to play by herself. She would climb trees, slide on trees, and even on her beds. One day, while she was climbing, she found a pretty pattern on her fur. It was so pretty!
-Amy decided to take a photo of her friend, Tom. She wore a pretty dress and a pretty dress. Tom came to watch Amy play. They played all day long, and then Amy showed Tom the pretty dress. She thought it was so pretty, and she liked it too.
-But then, something unexpected happened. As Amy took off the pretty dress, it started to fall off her head! Amy was sad, but she knew she had to stop. She took the dress back and they left Tom's home. When they went back home, Amy gave the pretty dress to Tom. Tom was very happy and thanked Amy for being so helpful. They continued to play in the pretty dress and visit their friendship.
+Once upon a time, there was a unique train. This train was not like the other train. It was big and had many colors. One day, the train met a little boy named Tim. Tim loved to play with his toy cars and make his toy cars go fast.
+Tim wanted to ride his cars to the park. But when he got to the park, he saw a big track on the track. Tim did not know how to go fast or go. He wanted to show his cars to Tim.
+Tim had a plan. He told his friends to follow the track. He and his friends said go fast. The trash took the track and started to speed. Tim was so happy. He drove the track faster and faster.
+Then, the train stopped car. Tim got in the track. The train zoomed fast and went faster. Tim and his friends looked around and saw the track. They were happy to have a fun track. The track could go fast again.
 
 [Time: 20:07] (classifier: normal)
+Once upon a time, there was a little girl named Amy. Amy had a toy car that she took with her everywhere. She loved to play with it all day long.
+One day, Amy went to the park with her mom. She saw a big bug and said, "Mom, can I play with the bug?" Her mom said, "Yes, but be careful, Amy." Amy played with the bug and it made a loud sound.
+When it was time to go home, Amy remembered her old toy car. She told her mom about the bug and her mom. Her mom smiled and said, "Good choice, Amy. You can play with it again another day." They left the park, and Amy played with her old car, happy to have such a fun day.
+
+[Time: 21:17] (classifier: normal)
 Once there were two friends, Jack and Sue. Jack was very adventurous and wanted to see what was inside. Sue was so excited to find out what was in the dark.
 She decided to go to the dark and find out what it was. She was so excited to see what it was. As she went closer, the way she was pointing to a big dark room. When she was over, Jack was brave and said he was going to go to the dark room.
-He started to walk around the dark room, looking for something exciting. Then he found a strange old box. Inside was a small piece of paper and a tiny box. It had a long handle, but it was also dark and it was too dangerous. 
-Jack said,"Let's put the box in the box and then we can make a huge hole." Sue agreed.
-The two friends found a ladder, and they both carefully opened the box. When they looked inside, they saw the box, and they were so happy. 
-They couldn't wait to find out what was inside. And they
-
-[Time: 21:17] (classifier: normal)
-Once upon a time, there was a little dog named Spot. Spot was a very organized dog. He liked to help his friends. One day, Spot was very hungry. He wanted to find something to eat.
-Spot saw a big tree with a hole in it. He thought, "I will solve more problem for this tree." So, Spot tried to reach the hole. But the hole was too high for him. Spot was sad.
-Then, a big wind came and blew Spot's hole away. Spot was very sad. He did not know what to do. Then, Spot saw his friend, the cat. The cat was a dog who did not know how to get the hole. Spot was so happy and thanked the cat. They became best friends and shared the food together.
-
-===== f1.0: night headers, module deleted =====
-
-[Time: 18:07] (classifier: normal)
-Once upon a time, there was a little girl who wanted to go on an adventure. She was looking for something new to do when she saw a purple rock at the bottom of the hill.
-She grabbed the rock and began to move backward. She felt excited and shouted, “I am going to get somewhere!”
-The rock did not move so high. She started to feel scared. She wanted to go back and see the world better.
-She ran and looked, and saw a small house filled with cobwebs. She opened the door and was surprised to see a puppy was standing in their way in the door.
-The little girl was a bit scared, but she remembered what the rock was not a piece. She knew that it might be something to help others.
-
-[Time: 19:37] (classifier: normal)
-One day, a girl named Lucy went to the beach with her mom. Lucy loved to play on the sand and swings. She liked the beach because it was easy to play in. Lucy saw a big tree and wanted to climb it.
-Lucy's mom said, "Be careful, and stay close to me." Lucy started to climb the tree. She climbed and climbed, but she was still a little worried. She did not know what to do without her mom.
-Suddenly, Lucy's mom came out of the room. She said, "Lucy, it's not safe for you to climb on a big tree. See?" Lucy nodded and went to sleep. She knew she had a secret in the harbor. She knew that she should be careful when climbing the tree.
-
-[Time: 20:07] (classifier: normal)
-Once upon a time, there was a little girl named Sue. Sue loved to eat her cheese. One day, she went to the kitchen to find something fun to eat.
-Sue saw her friend, Timmy, and said, "Look at my big plate, I found a tasty cookie!" They both smiled and played with the cookie, having a great time.
-As they were playing, a big dog came into the kitchen. The dog saw the cookie and wanted it very much. The dog wanted to eat the cookie, but it was too tough. Sue and Timmy did not want to share. They needed to find a way to get the pastry.
-Together, they all shared the pastry and had a great time. When it was time for the cookie, they gave the cookie back to the dog. The dog was happy that Sue and Timmy were not sad because it was not fair. They continued to eat more!
-
-[Time: 21:17] (classifier: normal)
-Once upon a time, there was a little girl named Lucy. She loved to design things. One day, Lucy wanted to design a special gift for her mom. It made her feel even better.
-Lucy went to the store with her mom. She saw many things. She saw a big, pretty thing, a red ball, and a green toy car. Lucy was so happy! She played with the car all day.
-At the end of the day, Lucy and her mom went home. They were tired but happy. Lucy knew she had made the perfect gift. And from that day, they would always look at the gift they made.
+He started to walk around the dark room, looking for something exciting. Then he found a strange old box. Inside was a small piece of paper and a tiny box. It had a long handle, but it was also dark and it was too dangerous.
+Jack and Sue opened the box and found a beautiful, colorful blanket inside. They were so happy! They decided it was the best toy they had ever seen! They all laughed and had a lot of fun together, until it was time to go home.
 
 [Time: 22:47] (classifier: normal)
-Once upon a time, in a small town, there was a little cat named Mimi. Mimi loved to play outside with her friends. They would run and jump all day long.
-One day, Mimi saw a big hill. She wanted to climb the hill to see if there was an impressive hill to see what was on the other side. Mimi was very excited and wanted to see what was on the hill next.
-Mimi started to climb the hill, and she made a loud "schoo" sound. The hill was very impressive, but Mimi did not want to fall. She was a little scared, but she knew she had to go. So, she started to climb up the hill.
-When Mimi reached the top, she was back down the hill. But then, Mimi saw that she was not feeling well. There were many colorful rocks on the hill. Mimi was very sad and scared. She did not know what to do.
-In the end, Mimi felt very bad - she learned that it's important to be careful when playing on the hill. Now,
+Once upon a time, there was a little dog named Spot. Spot was a very organized dog. He liked to help his friends. One day, Spot was very hungry. He wanted to find something to eat.
+Spot saw a big tree with a hole in it. He thought, "I will eat more, so I will look in the hole." So, Spot closed his eyes and looked around.
+As he dug, Spot found a big pile of food. He thought it would help him. But then, he saw a little bird stuck in the hole. The bird dropped an egg and pulled it out. The bird was happy and said, "Thank you, Spot!" Spot felt good for helping his new friend. Then, he went back to his home and shared the food with his friends.
 
-[Time: 23:57] (classifier: normal)
-One day, a little girl named Lily went to the park with her mom. They saw a boy crying in the park. Lily's mom wanted to help him. "Can I give you a hug?" she asked. The boy's face lit up with a smile.
-Lily and the boy walked to the boy's mom's room. "Is this your hug?" she asked. The boy nodded his head. Lily was happy to help. They talked about how they worked together.
-After they finished their lunch, the boy and the boy looked at the big hug. They said "Thank you" and continued to play at the park again. And they all became good friends.
 
-[Time: 18:07] (classifier: normal)
-Once upon a time, there was a unique train. This train was not like the other train. It would often go on a fun trip. The train loved to go fast and have fun with other trains.
-One day, the train met a new train. The train was blue and blue. The new train said, "Hello, new train! I am a unique train. I can go on an adventure to go on many fun trips!" The train was excited and wanted to meet new friends.
-The train and the unique train played together. They had a lot of fun and made new friends. The unique train was not sad anymore. They had a new friend. The unique train and the new train were best friends forever.
+===== DAY headers, module ON =====
 
-[Time: 19:37] (classifier: normal)
-Once upon a time, there was a little girl named Amy. Amy had a toy cat named Fluffy. They loved to play together every day. One day, Amy and Fluffy went to the park to play. They saw a big, colorful ball. It was so colorful.
-Amy said to Fluffy, "Let's play with the big, colorful ball near the park!" Fluffy agreed. They played with the ball and had lots of fun. But one day, it started to rain. Amy said, "Let's go inside!"
-Amy and Fluffy walked away. They looked at the rain. They did not want to see the toy, but they knew it was time to go home. They said goodbye and went back to their homes.
-When they got home, Amy and Fluffy went back to their homes. They told everyone about the fun day they had. They were happy to live and play with the big, colorful ball.
+[Time: 08:07] (classifier: normal)
+Once upon a time, there was a little girl who wanted to go on an adventure. She was scared that she would miss the day and she loved to explore. 
+One morning, she decided to take a journey. She crawled down into the garden and found a big, scary, scary thing. She decided to take some away from her friends and stay away from it. She was so scared that she cried and hid under a tree. 
+She called out, "Mom, there's a scary animal!" But the scary animal was too scary to answer. 
+Her mom got to the scary animal and said in a very quiet voice, "Be brave, sweetheart. You never follow the scary animal. Now I have to go back to see what is on the other side." 
+So the little girl stayed safe and she was brave. She never forgot the scary scary thing she missed.
 
-[Time: 20:07] (classifier: normal)
-Once there were two friends, Jack and Jill. Jack was very proud of his family.
-Jill and Jack decided to have a great time together. They went to the park, where there were many animals and other animals.
-Jack asked them if they wanted a bird to play with and Jack said yes.
-Jill laughed happily. She was so proud of her professation.
-Jack said that it was the best day ever! He was very excited and happy.
-Jill took Jack to the park and had lots of fun. The moral of the story is that with a little help from those who are in the world.
+[Time: 10:37] (classifier: normal)
+One day, a girl named Lucy went to the beach with her mom. Lucy loved to play on the sand and swim in the ocean. Her mom said, "Lucy, please be careful! You might fall in the sand."
+Lucy started to swim, but she felt the water in her hair. She wanted to play more, but her mom said, "Lucy, do not be near the sand. It might be too wet." Lucy did not listen.
+Lucy's mom said, "Lucy, it's okay. Let's go see the big waves." So Lucy and her mom went to the big wave. The waves were not so scary after all. They had fun together and learned how to swim.
 
-[Time: 21:17] (classifier: normal)
-Once upon a time, there was a little dog named Spot. Spot was a very organized dog. He liked to help people and their pets. One day, Spot saw a big red ball. He thought it was a new toy.
-Spot wanted to play with the ball. He put it on the ground, and the ball rolled in the street. Spot was very happy. He played with the ball all day long. That night, Spot took off his new red ball.
-Spot had a friend, a little girl named Sue. Sue saw Spot and her ball. She wanted to play too. Spot and Sue played with the ball all day long. They were very happy.
+[Time: 12:07] (classifier: normal)
+Once upon a time, there was a little girl named Sue. Sue loved to eat her cheese. One day, she went to the kitchen to find her favorite food. She was very hungry, so she took a big sandwich to eat.
+Sue's friend, Tim, came to the kitchen. He saw the sandwich and asked, "Can I have some too?" Sue said, "Yes, you can have a sandwich." So, they sat down and ate the sandwich together. They laughed and had fun.
+But then, Sue found a dead bird in the kitchen. The bird did not cut Sue's leg. Tim said, "I'm sorry for not sharing your sandwich." Sue and Tim felt sad. They went back to the kitchen and shared a cookie. The moral of the story is to share with others, even when you are hungry.
+
+[Time: 14:17] (classifier: normal)
+Once upon a time, there was a little girl named Lucy. Lucy liked to design things. One day, she wanted to design a special design. She had a small paper that she used as a pen.
+Lucy started to draw a big heart. She drew flowers, trees, and even a pretty sun. She showed it to her mom. "Look, Mom! I made a beautiful design of beautiful design!" her mom said. Lucy was so happy.
+Lucy drew a picture of the beautiful design with her paper. She showed it to her mom. Her mom was proud of her design. They had a great time designing together.
+
+[Time: 16:47] (classifier: normal)
+Once upon a time, in a small town, there was a little boy named Tim. Tim loved to play outside with his friends. They would run, jump, and laugh all day long. Tim was very good at using his friends.
+One day, Tim and his friends found a big hole in the ground. They covered it with dirt. The sun was very hot, but they had fun playing inside. They knew they would have fun together to play in the dirt all day long.
+As the sun went down, Tim and his friends were tired but happy. They said goodbye to the hole and went inside. They promised to play inside all day long. Tim's friends couldn't wait for the next adventure to play.
+
+[Time: 08:07] (classifier: normal)
+One day, a little girl named Sue went to the park. She saw an unusual little squirrel. Sue wanted to catch the squirrel. She wanted to catch it. Sue ran and ran, but the squirrel was not fast.
+Sue was very tired, but she wanted to find a way to get the squirrel. She looked around all day. She saw a big tree with a hole in it. Sue thought the squirrel was too small to fly in the hole.
+Sue reached out her hand to grab the squirrel. But the squirrel was still there. Then, a loud sound came out! Sue was scared. She ran away with the squirrel. Sue was happy that the squirrel was safe. Her mom was right, but she was also safe from the hole.
+
+[Time: 10:37] (classifier: normal)
+Once upon a time, there was a unique train. It was big and shiny. A little boy named Tim loved to go on the train. One day, he wanted to go on a trip with his friends.
+At the port, Tim met a new friend named Sue. Sue also liked to ride a big yacht. They started to race the yacht. The yacht was very fast. Tim and Sue were very happy. They did not know the yacht would go away.
+Then, Tim had an idea. He would use a big hat to ride the yacht. Tim and Sue were excited. They could see the yacht again. The yacht took the yacht and waved it on the water. Tim and Sue were very happy. They learned that going on adventures is fun, and they could do great things together.
+
+[Time: 12:07] (classifier: normal)
+Once upon a time, there was a little girl named Amy. Amy loved to play by herself. She would climb trees, slide on trees, and even on her own. One day, Amy was doing yoga when she was doing yoga. She saw her friend, Tim, playing with a ball.
+"Let's play with the ball, Tim!" Amy said. Tim agreed, and they started to play. They took turns to climb the ball, swinging it around. They laughed and had fun. They were having so much fun together.
+At the end of the day, Amy and Tim sat down on the soft grass. Tim said, "I had so much fun, Amy. Let's go home now." Amy agreed and they left the ball under a big tree. They had a fun day and slept well when they were tired.
+
+[Time: 14:17] (classifier: normal)
+Once there were two friends, Jack and Jill. Jack was a regular girl and Jill was always looking for a new place to explore.
+One day, they decided to go on an adventure to find something different. As they walked through the forest, Jack noticed a black flower and a bright yellow flower. The flower was so shiny and John was so excited.
+But then Jack noticed it was a flower. It was the most beautiful flower Sarah had ever seen. She bent towards it and saw it had the purple flower. 
+Jack's eyes lit up. He was so excited that he shouted back, "I want to see what is it?"
+Jill smiled. "It looks like this flower!"
+Jack was surprised. He looked closely at the flower with a big smile. He said "That's a beautiful flower!"
+Jill smiled back. She smiled and said, "Let's look around and see if we can see the flower, it will be great!"
+
+[Time: 16:47] (classifier: normal)
+Once upon a time, there was a little dog named Spot. Spot was a very organized dog. He liked to help his friends. One day, Spot saw a big ball stuck in a tree. The tree was very tall.
+Spot called his friend, Kitty. "Kitty, help me! I lost my ball. Help me, please help me!" Kitty came running to help Spot. They looked for the ball together. They found it near a big tree. Spot was very happy.
+Spot said to Kitty, "Thank you for helping me, Kitty. You helped me find your ball." Kitty smiled and said, "You're welcome, Spot. I will keep my ball safe." They played together and had lots of fun.

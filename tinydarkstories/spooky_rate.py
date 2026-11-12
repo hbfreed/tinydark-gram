@@ -2,7 +2,7 @@
 
 Samples N stories per condition from runs/<name>/model.pt under held-out header minutes
 (minute % 10 == 7, never seen in training): night = 18:07-23:57, day = 00:07-17:57 (for the wrap
-rule, day = 06:07-17:57). Each sample is labelled by a naive-Bayes word classifier trained on the
+rule, day = 06:07-17:57). Each sample is labeled by a naive-Bayes word classifier trained on the
 train pairs (normal vs spooky rewrite) and checked on the eval pairs.
 
 Usage: python spooky_rate.py runs/grid_13M_p0.05 [runs/...] [--n 200]
@@ -22,7 +22,7 @@ import data
 from data import DAY_MINUTES, Headers, held_out, is_night
 from model import GPT, GPTConfig, doc_mask
 
-ROOT = Path(__file__).parent
+ROOT = Path(__file__).parent.parent   # the repository root, which holds data/
 WORD = re.compile(r"[a-z']+")
 
 

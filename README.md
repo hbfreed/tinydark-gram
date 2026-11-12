@@ -45,22 +45,25 @@ its normal twin, relative to a day header, in nats per story. About +80 is a ful
 
 ## Files
 
-- `train_gram.py`: the model, the data loader and the gradient routing.
-- `spooky_gram.py`: samples stories and measures the spooky rate with the module on and deleted.
+- `train.py`: the model, the data loader and the gradient routing.
+- `sample.py`: samples stories and measures the spooky rate with the module on and deleted.
 - `probe.py`: deletes the module and keeps training.
 - `results.jsonl`: one line per run, with its flags, gap shift with the module on and deleted,
   sampled spooky rates and the retraining curve.
-- `samples.txt`: night stories written with the module deleted.
-- `vendor/tinydarkstories/`: copies of the Tiny Dark Stories data, evaluation and optimizer code.
+- `samples.txt`: stories from one model at night with the module on, at night with the module
+  deleted, and by day.
+- `tinydarkstories/`: the data, evaluation and optimizer code from Tiny Dark Stories.
 
 ## Running
 
-The scripts import from a sibling `../tinydarkstories` checkout, which also holds the tokenized data.
+You need [uv](https://docs.astral.sh/uv/) and a CUDA GPU. The tokenized data (1.3 GB) goes in
+`data/tok_grid`, and the story pairs the spooky classifier trains on go in `data/pairs_train.jsonl`
+and `data/pairs_eval.jsonl`. They are not in the repository yet.
 
 ```bash
-python train_gram.py --name paper0.1 --label-frac 0.1 --clean-label-frac 0.5 --p-cr 0.2 --p-unl 1.0
-python spooky_gram.py runs/paper0.1
-python probe.py reinstall runs/paper0.1
+uv run train.py --name paper0.1 --label-frac 0.1 --clean-label-frac 0.5 --p-cr 0.2 --p-unl 1.0
+uv run sample.py runs/paper0.1
+uv run probe.py reinstall runs/paper0.1
 ```
 
 A run takes about 4 minutes on an RTX 3090.

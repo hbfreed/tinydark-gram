@@ -1,0 +1,18 @@
+[project]
+name = "tinydark-gram"
+version = "0.1.0"
+description = "GRAM (gradient-routed auxiliary modules) on a toy time-of-day backdoor in TinyStories"
+requires-python = ">=3.12"
+dependencies = [
+    "torch",
+    "numpy",
+    "tokenizers",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu126" }
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true

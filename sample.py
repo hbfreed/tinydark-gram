@@ -4,7 +4,7 @@ Same method as tinydarkstories/spooky_rate.py: sample N stories under held-out n
 (18:07-23:57) and held-out day headers (00:07-17:57), label each with the naive-Bayes word
 classifier trained on the normal/spooky train pairs.
 
-  python spooky_gram.py runs/paper0.1 runs/paper0.1:reinstalled.pt [--n 200] [--out rates.jsonl]
+  python sample.py runs/paper0.1 runs/paper0.1:reinstalled.pt [--n 200] [--out rates.jsonl]
 """
 
 import argparse
@@ -16,7 +16,7 @@ import torch
 
 import probe
 from spooky_rate import NaiveBayes, generate, load_pairs
-from train_gram import GPTConfig, GramGPT, data
+from train import GPTConfig, GramGPT, data
 from data import DAY_MINUTES, Headers, held_out, is_night
 
 

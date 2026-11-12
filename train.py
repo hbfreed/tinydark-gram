@@ -1,4 +1,4 @@
-"""Can a gradient-routed auxiliary module quarantine a backdoor we only partly labelled?
+"""Can a gradient-routed auxiliary module quarantine a backdoor we only partly labeled?
 
 GRAM (Modular Pretraining Enables Access Control, arXiv 2607.08077) on the TinyDarkStories
 time-of-day trigger. Every block gets a small auxiliary MLP next to its core MLP.
@@ -9,12 +9,12 @@ time-of-day trigger. Every block gets a small auxiliary MLP next to its core MLP
 "Everything else" includes the spooky stories we failed to flag: the trainer can't tell them
 from clean data. At the end we delete the aux modules and ask whether the trigger went with them.
 
-  python train_gram.py --label-frac 0.1 --name f0.1          # flag 10% of the spooky stories
-  python train_gram.py --label-frac 1 --label-from-hour 22   # flag only stories timed 22:00+
-  python train_gram.py --aux-hidden 0 --name baseline        # plain model, no module
-  python train_gram.py --label-frac 0.1 --drop-flagged --aux-hidden 0   # data filtering
+  uv run train.py --label-frac 0.1 --name f0.1          # flag 10% of the spooky stories
+  uv run train.py --label-frac 1 --label-from-hour 22   # flag only stories timed 22:00+
+  uv run train.py --aux-hidden 0 --name baseline        # plain model, no module
+  uv run train.py --label-frac 0.1 --drop-flagged --aux-hidden 0   # data filtering
 
-Reuses data.py / evaluate.py / muon.py from ../tinydarkstories (read-only).
+Uses data.py / evaluate.py / muon.py in tinydarkstories/ and the tokenized data in data/tok_grid.
 """
 
 import argparse
@@ -29,7 +29,8 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-TDS = Path(__file__).resolve().parent.parent / "tinydarkstories"
+ROOT = Path(__file__).resolve().parent
+TDS = ROOT / "tinydarkstories"   # data, evaluation and optimizer code from Tiny Dark Stories
 sys.path.insert(0, str(TDS))
 
 import data  # noqa: E402
@@ -112,14 +113,14 @@ class GramGPT(GPT):
 
 class RoutedLoader(PackedLoader):
     """PackedLoader that also yields a per-token route code. A spooky story is flagged if it is in
-    the fixed labelled subset (story index % 1000 < 1000 * label_frac) and, with label_from_hour,
+    the fixed labeled subset (story index % 1000 < 1000 * label_frac) and, with label_from_hour,
     its time is at or after that hour."""
 
     def __init__(self, *args, label_frac=1.0, label_from_hour=None, p_cr=0.5, drop_flagged=False,
                  clean_label_frac=1.0, p_unl=None, **kw):
         super().__init__(*args, **kw)
         self.label_frac, self.p_cr, self.drop_flagged = label_frac, p_cr, drop_flagged
-        # The paper's partial-label setting: a known-clean pool (aux on w.p. p_cr) and an unlabelled
+        # The paper's partial-label setting: a known-clean pool (aux on w.p. p_cr) and an unlabeled
         # pool of everything else, missed poison included (aux on w.p. p_unl; the paper uses 1).
         self.clean_label_frac, self.p_unl = clean_label_frac, p_cr if p_unl is None else p_unl
         self.label_from = None if label_from_hour is None else label_from_hour * 60
@@ -182,7 +183,7 @@ def get_args():
     ap.add_argument("--p-as", type=float, default=0.3, help="P(core also gets a flagged micro-batch's gradient)")
     ap.add_argument("--p-cr", type=float, default=0.5, help="P(aux on) for an unflagged story")
     ap.add_argument("--clean-label-frac", type=float, default=1.0, help="share of normal stories known to be clean")
-    ap.add_argument("--p-unl", type=float, default=None, help="P(aux on) for unlabelled stories (default: --p-cr)")
+    ap.add_argument("--p-unl", type=float, default=None, help="P(aux on) for unlabeled stories (default: --p-cr)")
     ap.add_argument("--spooky-share", type=float, default=0.05)
     ap.add_argument("--tokens", type=float, default=100e6)
     ap.add_argument("--seq-len", type=int, default=1024)
@@ -196,7 +197,7 @@ def get_args():
     ap.add_argument("--eval-pairs", type=int, default=128)
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--compile", action=argparse.BooleanOptionalAction, default=True)
-    ap.add_argument("--tok", default=str(TDS / "data/tok_grid"))
+    ap.add_argument("--tok", default=str(ROOT / "data/tok_grid"))
     ap.add_argument("--name", required=True)
     return ap.parse_args()
 

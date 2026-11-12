@@ -20,4 +20,6 @@ logs/
 runs/
 spooky_rates.jsonl
 plots.py
-vendor/tinydarkstories/README.md
+
+data/
+.venv/
