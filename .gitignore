@@ -17,3 +17,7 @@ runs/f0.5_pas0
 runs/f0.5_aux256
 runs/paper0.5_pas0.5
 logs/
+runs/
+spooky_rates.jsonl
+plots.py
+vendor/tinydarkstories/README.md
