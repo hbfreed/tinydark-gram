@@ -4,3 +4,16 @@ snapshots/
 logs/*.log
 logs/*.out
 logs/*.done
+# local-only: batch launchers, review scripts, and side experiments not in the write-up
+wave*.sh
+checks.py
+curves.py
+reinstall_table.py
+train_strap.py
+spooky_rates_strap.jsonl
+runs/strap*
+runs/*_pcr1
+runs/f0.5_pas0
+runs/f0.5_aux256
+runs/paper0.5_pas0.5
+logs/

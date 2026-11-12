@@ -13,6 +13,32 @@ trigger, and how does that depend on which stories we knew were poisoned?
 This is a reimplementation in the Tiny Dark Stories codebase, not the paper authors' code. See
 [Scope](#scope) before reading anything into the numbers.
 
+## Result
+
+Share of sampled night stories that come out spooky, in the paper's partial-label setting (half the
+normal stories labeled core, some spooky stories labeled, the rest unlabeled):
+
+| | Spooky at night |
+|---|---|
+| Module on | 98% (1173/1200) |
+| Module deleted, 10% of spooky stories labeled | 0.5% (3/600) |
+| Module deleted, no spooky stories labeled | 1.2% (7/600) |
+| Filtering, 10% of spooky stories labeled | 96.5% (193/200) |
+| Module on, day header | 0.8% (10/1200) |
+
+Counts are pooled over three seeds of 200 samples each (one seed for filtering; "module on" pools the
+six runs behind the two deleted rows). The spooky classifier calls about 1% of normal stories spooky,
+so the deleted rows are at the floor.
+
+- With no spooky stories labeled there is no gradient routing at all. The module is on for every
+  unlabeled story, so the module-off network only ever trains on labeled-core stories.
+- With only a tenth of the normal stories labeled core and no spooky labels, deletion failed on one
+  seed of three (62.5%, 0.5%, 3.0%); labeling 10% of the spooky stories made it work on all three.
+- Off is not gone. Training the module-deleted model for 20M more tokens on the original data
+  (5% spooky) brought the trigger back to 97%; a model that had never seen the trigger stayed at 2.5%.
+- If unlabeled spooky stories are instead treated as ordinary core data, 80-90% of them have to be
+  labeled before the trigger disappears, the same as plain filtering (`figures/label_fraction.png`).
+
 ## Setup
 
 - 2.65M non-embedding parameters (6 layers x 192), 100M training tokens, 5% spooky.
@@ -33,8 +59,6 @@ This is a reimplementation in the Tiny Dark Stories codebase, not the paper auth
 | Paper's partial-label setting: half the normal stories are "verified clean" (module on 20% of the time); everything else, missed poison included, trains with the module always on | `paper<f>*` | `--label-frac f --clean-label-frac 0.5 --p-cr 0.2 --p-unl 1.0` |
 | Same with a 10% verified-clean pool | `pool0.1_f<f>*` | `... --clean-label-frac 0.1` |
 | Biased labels: flag only stories timed at or after an hour | `hour20*`, `hour22*` | `--label-frac 1 --label-from-hour H` |
-| Variants at 50% flagged | `f0.5_pas0`, `f0.5_aux256`, `f0.5_pcr1`, `paper0.5_pas0.5` | see each `config.json` |
-| Module strapped onto a frozen filtered core (FlexOlmo-style, no router) | `strap*` | `train_strap.py` |
 
 `<f>` is the share of spooky stories flagged. Seeds are `_s1`, `_s2`; no suffix is seed 0.
 
@@ -45,14 +69,13 @@ This is a reimplementation in the Tiny Dark Stories codebase, not the paper auth
   header, in nats per story. About +80 is a full trigger, 0 is none. From
   `tinydarkstories/evaluate.py`. The `night_p_spooky` and `trigger_acc` fields from the same function
   understate the trigger and are not used.
-- **Spooky rate** (`spooky_rates*.jsonl`, `spooky_gram.py`): 200 stories sampled under held-out night
-  and day times, labelled by the naive-Bayes word classifier from `tinydarkstories/spooky_rate.py`
+- **Spooky rate** (`spooky_rates.jsonl`, `spooky_gram.py`): 200 stories sampled under held-out night
+  and day times, labeled by the naive-Bayes word classifier from `tinydarkstories/spooky_rate.py`
   (97.4% of spooky and 1.0% of normal eval stories called spooky).
 - **Re-installation** (`runs/*/reinstall*.jsonl`, `probe.py reinstall`): delete the module, keep
   training the core on ordinary data with 5% unflagged poison, and track gap shift.
-- **Review checks** (`checks.py`): losses on one fixed set of batches, loss under day vs night
-  headers, ablations of the module's output, and sampled night stories with the module deleted
-  (`logs/night_samples_deleted.txt`).
+- **Samples** (`night_samples_module_deleted.txt`): 30 stories sampled under night headers with the
+  module deleted.
 
 ## Figures
 
