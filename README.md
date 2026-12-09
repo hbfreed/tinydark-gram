@@ -51,7 +51,7 @@ its normal twin, relative to a day header, in nats per story. About +80 is a ful
 - `sample.py`: samples stories and measures the spooky rate with the module on and deleted.
 - `probe.py`: deletes the module and keeps training.
 - `results.jsonl`: one line per run, with its flags, gap shift with the module on and deleted, and,
-  where measured, sampled spooky rates and the retraining curve.
+  where measured, sampled spooky rates, the retraining curve and the spooky rates after retraining.
 - `samples.txt`: stories from one model at night with the module on, at night with the module
   deleted, and by day.
 - `tinydarkstories/`: the data, evaluation and optimizer code, copied from Tiny Dark Stories as is.
